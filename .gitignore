@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+
+# Go
+backend/bin/
+*.exe
+
+# Docker / local data
+postgres_data/
+
+# ML models
+ml-service/model/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
